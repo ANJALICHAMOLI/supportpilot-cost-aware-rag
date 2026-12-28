@@ -1,6 +1,6 @@
-# SupportPilot — Cost-Aware RAG Support Copilot
+# SupportPilot — Cost Aware RAG Support Copilot
 
-A cost-aware customer support AI application built with RAG, intelligent LLM routing, budget control, monitoring, and automated evaluation.
+A cost aware customer support AI application built with RAG, intelligent LLM routing, budget control, monitoring, and automated evaluation.
 
 ## 1. ✨ Features
 
