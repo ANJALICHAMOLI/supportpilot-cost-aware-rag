@@ -14,6 +14,9 @@ from monitoring.cost_tracker import BudgetTracker, estimate_cost
 from monitoring.logger import log_request, load_logs
 from evaluation.evaluate import run_evaluation
 
+st.set_page_config(page_title="SupportPilot AI", layout="wide")
+st.title("🛠️ SupportPilot AI — Cost Aware RAG Support Copilot")
+
 load_dotenv()
 for _env_key in ("GROQ_API_KEY", "GOOGLE_API_KEY"):
     if not os.getenv(_env_key):
@@ -34,10 +37,6 @@ if "budget_tracker" not in st.session_state:
 
 if "vector_store" not in st.session_state:
     st.session_state.vector_store = load_vector_store() if vector_store_exists() else None
-
-
-st.set_page_config(page_title="SupportPilot AI", layout="wide")
-st.title("🛠️ SupportPilot AI — Cost Aware RAG Support Copilot")
 
 
 tab_chat, tab_upload, tab_dashboard, tab_eval, tab_budget = st.tabs([
