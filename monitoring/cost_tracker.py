@@ -6,8 +6,8 @@ MODEL_PRICING = {
         "output_per_1k": 0.004,
     },
     "gemini-flash-latest": {
-        "input_per_1k": 0.0003,
-        "output_per_1k": 0.0025,
+        "input_per_1k": 0.0015,
+        "output_per_1k": 0.0075,
     },
 }
 
