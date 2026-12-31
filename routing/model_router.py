@@ -2,10 +2,10 @@
 from langchain_groq import ChatGroq
 from langchain_core.prompts import ChatPromptTemplate
 
-CHEAP_MODEL = "qwen/qwen3.6-27b"
+CHEAP_MODEL = "qwen/qwen3.8-27b"
 STRONG_MODEL = "gemini-flash-latest"
 
-ROUTER_MODEL = "qwen/qwen3.6-27b"
+CHEAP_MODEL = "qwen/qwen3.8-27b"
 
 ROUTER_PROMPT = ChatPromptTemplate.from_messages([
     (
