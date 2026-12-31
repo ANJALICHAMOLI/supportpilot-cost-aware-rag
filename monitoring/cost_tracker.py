@@ -1,9 +1,9 @@
 from routing.model_router import CHEAP_MODEL  
 
 MODEL_PRICING = {
-    "qwen/qwen3.6-27b": {
-        "input_per_1k": 0.00005,
-        "output_per_1k": 0.00008,
+    "qwen/qwen3.8-27b": {
+        "input_per_1k": 0.0008,
+        "output_per_1k": 0.004,
     },
     "gemini-flash-latest": {
         "input_per_1k": 0.0003,
