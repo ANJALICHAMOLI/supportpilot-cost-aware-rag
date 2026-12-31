@@ -156,7 +156,7 @@ The evaluation runs through the actual RAG pipeline rather than a separate mock 
 
 During evaluation and testing, several issues were identified and fixed:
 
-- Replaced the unavailable `llama-3.1-8b-instant` model with `qwen/qwen3.6-27b`.
+- Replaced the retired `llama-3.1-8b-instant` model with Qwen on Groq (now `qwen/qwen3.8-27b`).
 - Fixed Qwen router output parsing when responses contained `<think>` blocks.
 - Improved the RAG prompt to match facts by meaning instead of exact wording.
 - Fixed source evaluation mismatches by normalizing document metadata to filenames.
